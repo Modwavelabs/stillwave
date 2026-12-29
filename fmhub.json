@@ -1,0 +1,12 @@
+{
+  "displayname": "Stillwave",
+  "what": "A pocket lo-fi and ambient radio for the FM-1. Explore 14 animated stations, including five beatless ambient scenes. Music is generated live and offline, with playable keys and adjustable mixes.",
+  "author": "Modwave Labs",
+  "kinds": [
+    "groove",
+    "other"
+  ],
+  "image": "docs/img/screen-radio.png",
+  "color": "#D9A66E",
+  "sounds": "none"
+}
