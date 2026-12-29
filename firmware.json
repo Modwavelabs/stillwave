@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "stillwave",
+  "name": "STILLWAVE",
+  "author": "Modwave Labs; based on LOFI RADIO by ashtonwallen and AMB-1 by Charles Vestal",
+  "license": "MPL-2.0",
+  "tagline": "An endless lo-fi and ambient radio with animated pixel art.",
+  "description": "Stillwave: 14 live-generated stations, including beatless ambient and lo-fi grooves, original animated scenes and gentle messages.",
+  "tags": [
+    "generative",
+    "chords",
+    "fm"
+  ],
+  "install": "https://github.com/Modwavelabs/stillwave/releases",
+  "source": "https://github.com/Modwavelabs/stillwave",
+  "screenshot": "docs/img/screen-radio.png",
+  "hardware": {
+    "models": [
+      "FM-1"
+    ],
+    "flash": [
+      "856014",
+      "B36014"
+    ],
+    "features": [
+      "usb-audio-in",
+      "screen-reader"
+    ]
+  },
+  "credits": "Built on AMB-1 by Charles Vestal, on fm1-base and felucca-bsp, from Felucca by Leo Kuroshita (H\u00fcgelton Instruments)."
+}
