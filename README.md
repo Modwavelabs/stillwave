@@ -2,18 +2,18 @@
 
 **A little peace in your pocket.**
 
-Stillwave turns the M-VAVE FM-1 into an offline, self-playing lo-fi and ambient radio. It generates music in real time, with cozy animated pixel-art scenes and simple controls. No streaming, Wi-Fi, subscriptions or prerecorded songs.
+Stillwave turns the M-VAVE FM-1 into a pocket lo-fi radio, pairing automatically generated music with cozy animated pixel-art scenes. Pick a station, sit back, or play along.
 
 ![Stillwave — actual in-firmware Study scene](docs/img/screen-radio.png)
 
 ## Download
 Get **[Stillwave 1.0](https://github.com/Modwavelabs/stillwave/releases/tag/v1.0.0)**. Download the `Stillwave-1.0.fwsc` file for M-Flasher, and keep a backup of your original firmware and settings.
 
-- 14 unique radio stations, from Study and Jazz Cafe to Snow Day and Golden Hour.
-- Live-generated lo-fi grooves, keys, bass, melodies and vinyl texture.
-- Five softer, beatless ambient stations.
+- 14 themed radio stations, from Study and Jazz Cafe to Snow Day and Golden Hour.
+- On-device lo-fi grooves, keys, bass, melodies and vinyl texture.
+- Five relaxing stations with drums disabled by default.
 - Play along using the keyboard, adjust the mix and save your favorite settings.
-- Animated scenes, gentle messages and completely offline playback.
+- Animated scenes and gentle messages.
 
 ## Controls
 | Control | Action |
