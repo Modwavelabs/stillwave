@@ -8,5 +8,6 @@
   ],
   "image": "docs/img/screen-radio.png",
   "color": "#D9A66E",
-  "sounds": "none"
+  "sounds": "none",
+  "verify": "hub-8fd24152"
 }
