@@ -40,8 +40,10 @@ and loader tests passed, including app-region verification and flash bounds.
 Both flash IDs (0x856014 and 0xB36014) are accepted by the base's flash policy;
 new-chip update handshake test passed. Tested in the fm1-base host
 simulator: 14-station selection, audible ambient mode, frame differences,
-control screens, pause, saved settings and reboot. Physical FM-1 hardware
-was not available; this remains an unverified-on-device custom build.
+control screens, pause, saved settings and reboot. The developer subsequently tested Stillwave 1.0 on a physical FM-1 with the
+newer UC25HQ80 flash chip (0xB36014), and confirmed successful installation,
+operation and flashing another firmware afterward. The original flash chip
+is supported by the build but has not been physically tested by the developer.
 
 PROVENANCE AND SOURCE
 Direct base: LOFI RADIO by ashtonwallen
